@@ -14,7 +14,7 @@ Connect WhatsApp numbers to your applications and team inboxes. Send and schedul
 | Connect a CRM | Enable webhooks on the number, add your signed callback, and send a test event. |
 | Share a number with teammates | In the upcoming Shared inbox, invite a teammate to chosen chats or groups and choose view or reply access. |
 
-[Complete feature catalog](FEATURES.md) · [Shared inbox](SHARED-INBOX.md) · [CRM reply events and history](CRM-INTEGRATION.md)
+[Complete feature catalog](FEATURES.md) · [Shared inbox](SHARED-INBOX.md) · [CRM reply events and history](CRM-INTEGRATION.md) · [Self-hosting](SELF-HOSTING.md)
 
 ## Hosting and limits
 

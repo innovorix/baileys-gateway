@@ -1,12 +1,5 @@
 # Shared inbox
 
-## Implementation plan
-
-1. Store invitations and per-chat permissions separately from personal numbers and integration keys. Accept invitations only from the matching signed-in, verified email. Recheck assignments for every thread, file, manual read and reply, including replies already in the send queue.
-2. Keep sender attribution in a durable reply record. Keep dashboard read state separate from WhatsApp read receipts. Owners can turn off opening-to-read, and teammates use an explicit Mark as read button.
-3. Check unanswered assigned conversations against the owner's time zone and business days. Use the established mail transport or the paced WhatsApp queue for alerts. Start with escalation off and a 30-minute response window.
-4. Put Shared, Numbers and Developers in the primary navigation. Keep the existing chat visual language: green for actions, neutral panels, existing type, chat list alongside the thread at desktop widths. Stack the panels on phones and keep row actions beside their labels.
-
 ## Ownership and access
 
 Sign up or sign in with your own email. On **Shared**, select one of your linked numbers and invite a teammate by email. Choose existing chats, groups or type a phone number. View and reply start enabled. Clear Reply to make a chat read-only. Each invitation applies to one linked number. To share a route on a second number, send a separate invitation.
